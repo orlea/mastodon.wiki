@@ -4,7 +4,7 @@
 
 今動かしてるのは
 
-https://github.com/orlea/mastodon/releases/tag/v3.3.0-MOD
+https://github.com/orlea/mastodon/releases/tag/v3.4.1-MOD
 
 ブランチよくわからんくなってもタグはちゃんとやっとく
 
@@ -12,6 +12,7 @@ https://github.com/orlea/mastodon/releases/tag/v3.3.0-MOD
 
 もっとでかい画像も投稿できる/受け入れられるように。
 
+ブランチちゃんと管理する。
 
 # 独自commit
 
@@ -19,5 +20,9 @@ https://github.com/orlea/mastodon/releases/tag/v3.3.0-MOD
 
 https://github.com/orlea/mastodon/commit/d49b994af9a327a67e7f764c11e7bd7c3fe915af
 
+## Elasticsearch kuromojiへの対応commit
 
+https://github.com/orlea/mastodon/commit/b76af4646de3aee3ea55620bed08e4784825ec16
+
+試用中
 
